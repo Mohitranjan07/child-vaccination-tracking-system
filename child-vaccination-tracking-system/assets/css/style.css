@@ -1,0 +1,45 @@
+:root {
+    --brand-primary: #0d6efd;
+}
+
+.min-vh-100 {
+    min-height: calc(100vh - 56px);
+}
+
+.card-stat {
+    border: 0;
+    border-radius: 0.75rem;
+}
+
+.table thead th {
+    white-space: nowrap;
+}
+
+.badge-status {
+    min-width: 5.5rem;
+    display: inline-block;
+    text-align: center;
+}
+
+.hero {
+    background: linear-gradient(135deg, #0d6efd 0%, #6610f2 100%);
+    color: #fff;
+    border-radius: 1rem;
+    padding: 2.5rem 2rem;
+}
+
+.feature-icon {
+    width: 3rem;
+    height: 3rem;
+    border-radius: 0.75rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(13, 110, 253, 0.1);
+    color: var(--brand-primary);
+    font-weight: 700;
+}
+
+footer.site-footer {
+    margin-top: auto;
+}
